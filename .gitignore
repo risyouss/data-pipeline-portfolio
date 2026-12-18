@@ -1,0 +1,7 @@
+﻿venv/
+.venv/
+__pycache__/
+.env
+*.csv
+*.parquet
+!data/sample_data/*
